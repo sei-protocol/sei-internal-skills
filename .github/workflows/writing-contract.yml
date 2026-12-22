@@ -154,7 +154,7 @@ jobs:
         # that branch runs its author's code against every consumer's token, since
         # the caller is documented to grant pull-requests: write. Same pin this
         # repository's own job uses.
-        uses: vale-cli/vale-action@518a9136acc6e6668ce7c00d367051e0941e87ff # reviewdog
+        uses: vale-cli/vale-action@c8d0903ea2284a85b26b152d5527817dab41f796 # reviewdog
         with:
           # The Vale installed above is the one that lints. Left unset, this input
           # defaults to latest and the action downloads its own, so the version
